@@ -1,0 +1,396 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.01,0:00:08.81,Default,,0,0,0,,[clock ticking]
+Dialogue: 0,0:00:12.21,0:00:15.01,Default,,0,0,0,,[alarm clock ringing]
+Dialogue: 0,0:00:15.09,0:00:17.85,Default,,0,0,0,,[gasps]\NThe day has arrived!
+Dialogue: 0,0:00:17.93,0:00:19.61,Default,,0,0,0,,[alarm clock ringing]
+Dialogue: 0,0:00:19.69,0:00:21.05,Default,,0,0,0,,[alarm shuts off]
+Dialogue: 0,0:00:21.13,0:00:22.41,Default,,0,0,0,,[Starfire giggles]
+Dialogue: 0,0:00:26.49,0:00:29.05,Default,,0,0,0,,[giggles]
+Dialogue: 0,0:00:30.57,0:00:32.69,Default,,0,0,0,,[giggles]
+Dialogue: 0,0:00:43.13,0:00:45.93,Default,,0,0,0,,Happy Blorthog!
+Dialogue: 0,0:00:46.01,0:00:46.97,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:47.05,0:00:49.21,Default,,0,0,0,,[music on stereo]
+Dialogue: 0,0:00:49.29,0:00:51.41,Default,,0,0,0,,{\i1}IJ' Pump it up pump if UP N{\i0}
+Dialogue: 0,0:00:51.49,0:00:52.77,Default,,0,0,0,,{\i1}IJ' Pump it up pump it up MN{\i0}
+Dialogue: 0,0:00:52.85,0:00:54.49,Default,,0,0,0,,Come on, Beast Boy,\Ngive me that thing!
+Dialogue: 0,0:00:54.57,0:00:58.05,Default,,0,0,0,,Dude, I'm the middle\Nof a game, Cyborg!
+Dialogue: 0,0:00:58.13,0:01:00.17,Default,,0,0,0,,Yeah, my game,\N'cause it's my turn!
+Dialogue: 0,0:01:00.25,0:01:02.69,Default,,0,0,0,,-[Beast Boy] Give me the controller!\N-[Cyborg] No! Let go!
+Dialogue: 0,0:01:02.77,0:01:04.57,Default,,0,0,0,,[Beast Boy]\NIt is my turn!
+Dialogue: 0,0:01:04.65,0:01:08.33,Default,,0,0,0,,Friends, we must frolic and leap\Nin glorious celebration,
+Dialogue: 0,0:01:08.41,0:01:10.85,Default,,0,0,0,,for today is Blorthog,
+Dialogue: 0,0:01:10.93,0:01:13.41,Default,,0,0,0,,the Tamaranean festival\Nof friendship.
+Dialogue: 0,0:01:14.97,0:01:16.09,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:01:16.17,0:01:18.33,Default,,0,0,0,,[crash]
+Dialogue: 0,0:01:19.93,0:01:22.09,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:01:22.17,0:01:23.93,Default,,0,0,0,,Joyous greeting, friend.
+Dialogue: 0,0:01:24.01,0:01:25.65,Default,,0,0,0,,I, Starfire,
+Dialogue: 0,0:01:25.73,0:01:27.81,Default,,0,0,0,,give you this tinabula\Nas a symbol of--
+Dialogue: 0,0:01:27.89,0:01:29.01,Default,,0,0,0,,[grunts]\NYou're gonna pay for that,
+Dialogue: 0,0:01:29.09,0:01:30.45,Default,,0,0,0,,you little grass stain!
+Dialogue: 0,0:01:30.53,0:01:32.21,Default,,0,0,0,,[Cyborg grunting]
+Dialogue: 0,0:01:32.29,0:01:33.97,Default,,0,0,0,,[crash]
+Dialogue: 0,0:01:34.05,0:01:35.37,Default,,0,0,0,,[croaks]
+Dialogue: 0,0:01:35.45,0:01:37.53,Default,,0,0,0,,-[|aughs]\N-Many blessings, friend.
+Dialogue: 0,0:01:37.61,0:01:38.65,Default,,0,0,0,,May your ears be filled\Nwith sugar candies and--
+Dialogue: 0,0:01:38.73,0:01:39.81,Default,,0,0,0,,[Cybwg]\NBeast Boy!
+Dialogue: 0,0:01:39.89,0:01:41.73,Default,,0,0,0,,Look, I'll give you back\Nthe controller
+Dialogue: 0,0:01:41.81,0:01:43.69,Default,,0,0,0,,as soon as Raven gives back\Nmy nail clippers!
+Dialogue: 0,0:01:43.77,0:01:45.73,Default,,0,0,0,,-[growls]\N-[shrieks]
+Dialogue: 0,0:01:45.81,0:01:47.41,Default,,0,0,0,,Not gonna happen.
+Dialogue: 0,0:01:47.49,0:01:49.09,Default,,0,0,0,,How else am I supposed\Nto keep your toenails
+Dialogue: 0,0:01:49.17,0:01:50.53,Default,,0,0,0,,off the coffee table?
+Dialogue: 0,0:01:50.61,0:01:52.81,Default,,0,0,0,,Happiness and delight, friend.
+Dialogue: 0,0:01:52.89,0:01:55.97,Default,,0,0,0,,On this wondrous day,\NI wish you sunshine and bunny...
+Dialogue: 0,0:01:58.61,0:02:01.21,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:02:01.29,0:02:03.77,Default,,0,0,0,,Robin, could the music\Nbe a little louder?
+Dialogue: 0,0:02:03.85,0:02:05.57,Default,,0,0,0,,I can still hear myself think.
+Dialogue: 0,0:02:05.65,0:02:08.45,Default,,0,0,0,,[Beast Boy and Cyborg grunting]
+Dialogue: 0,0:02:10.81,0:02:12.33,Default,,0,0,0,,I only turned the music up
+Dialogue: 0,0:02:12.41,0:02:14.57,Default,,0,0,0,,to drown out all the yelling!
+Dialogue: 0,0:02:14.65,0:02:16.53,Default,,0,0,0,,[Beast Boy laughing]
+Dialogue: 0,0:02:16.61,0:02:18.13,Default,,0,0,0,,Whose turn is it now,\Ntough guy?
+Dialogue: 0,0:02:18.21,0:02:19.89,Default,,0,0,0,,Whose turn is it now?
+Dialogue: 0,0:02:19.97,0:02:21.45,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:02:21.53,0:02:24.89,Default,,0,0,0,,Knock it off! I can't work\Nwith you two acting like idiots!
+Dialogue: 0,0:02:24.97,0:02:26.13,Default,,0,0,0,,Great, Robin.
+Dialogue: 0,0:02:26.21,0:02:28.89,Default,,0,0,0,,More yelling will definitely\Nstop all the yelling.
+Dialogue: 0,0:02:28.97,0:02:31.09,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:02:32.49,0:02:35.01,Default,,0,0,0,,[Starfire]\NFriends, please, you must not...
+Dialogue: 0,0:02:35.09,0:02:37.37,Default,,0,0,0,,If we could simply...\NHappy Blor...
+Dialogue: 0,0:02:37.45,0:02:38.73,Default,,0,0,0,,'[¢rash]\N'lcybmrgl Whoa!
+Dialogue: 0,0:02:41.69,0:02:43.81,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:02:43.89,0:02:45.17,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:02:45.25,0:02:47.29,Default,,0,0,0,,Stop!
+Dialogue: 0,0:02:47.37,0:02:48.41,Default,,0,0,0,,{\i1}[music stops]{\i0}
+Dialogue: 0,0:02:48.49,0:02:51.13,Default,,0,0,0,,Friends must never\Nbehave this way,
+Dialogue: 0,0:02:51.21,0:02:52.81,Default,,0,0,0,,and especially not on Blorthog!
+Dialogue: 0,0:02:52.89,0:02:55.05,Default,,0,0,0,,Do you wish to invite\Nthe Rekmas?
+Dialogue: 0,0:02:55.13,0:02:56.49,Default,,0,0,0,,{\i1}Gesundheit?{\i0}
+Dialogue: 0,0:02:56.89,0:03:00.09,Default,,0,0,0,,On my world,\NRekmas means the Drifting,
+Dialogue: 0,0:03:00.17,0:03:03.41,Default,,0,0,0,,the point at which close friends\Nbegin to drift apart
+Dialogue: 0,0:03:03.49,0:03:06.57,Default,,0,0,0,,and their friendship\Nbegins to die.
+Dialogue: 0,0:03:08.13,0:03:09.85,Default,,0,0,0,,Oh, come on, Starfire.
+Dialogue: 0,0:03:09.93,0:03:12.41,Default,,0,0,0,,We are so not Rek-whatevering.
+Dialogue: 0,0:03:12.49,0:03:14.21,Default,,0,0,0,,We're getting on each other's\Nnerves a little.
+Dialogue: 0,0:03:14.29,0:03:15.45,Default,,0,0,0,,Big deal.
+Dialogue: 0,0:03:15.53,0:03:19.05,Default,,0,0,0,,Yeah, this is just\Ntypical roommate stuff.
+Dialogue: 0,0:03:19.13,0:03:22.13,Default,,0,0,0,,We're not going to drift apart,\NStar, I promise.
+Dialogue: 0,0:03:22.21,0:03:24.05,Default,,0,0,0,,We'll all be friends forever.
+Dialogue: 0,0:03:24.61,0:03:26.37,Default,,0,0,0,,Forever?
+Dialogue: 0,0:03:26.45,0:03:28.49,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:03:29.25,0:03:31.09,Default,,0,0,0,,[ringing]
+Dialogue: 0,0:03:31.17,0:03:32.65,Default,,0,0,0,,Titans, trouble!
+Dialogue: 0,0:03:38.93,0:03:41.25,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:03:43.09,0:03:47.41,Default,,0,0,0,,IJ' When there's trouble\Nyou know who to call {\i1}N{\i0}
+Dialogue: 0,0:03:47.49,0:03:48.45,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:03:48.53,0:03:49.89,Default,,0,0,0,,IJ' From their tower IJ'
+Dialogue: 0,0:03:49.97,0:03:53.05,Default,,0,0,0,,NThey can see it all IJ'
+Dialogue: 0,0:03:53.13,0:03:54.45,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:03:54.53,0:03:57.05,Default,,0,0,0,,IJ' When there's evil\Non the attack N'
+Dialogue: 0,0:03:57.13,0:03:59.85,Default,,0,0,0,,IJ' You can rest knowing\Nthey got your back IJ'
+Dialogue: 0,0:03:59.93,0:04:04.25,Default,,0,0,0,,H' 'Cause when the world needs\Nheroes on patrol {\i1}H'{\i0}
+Dialogue: 0,0:04:04.33,0:04:08.09,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}\NIJ' Go N'
+Dialogue: 0,0:04:08.17,0:04:12.53,Default,,0,0,0,,IJ' With their super powers\Nthey unite {\i1}N{\i0}
+Dialogue: 0,0:04:12.61,0:04:13.69,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:04:13.77,0:04:15.77,Default,,0,0,0,,IJ' Never met a villain {\i1}H'{\i0}
+Dialogue: 0,0:04:15.85,0:04:18.21,Default,,0,0,0,,H' That they liked {\i1}H'{\i0}
+Dialogue: 0,0:04:18.29,0:04:19.69,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:04:19.77,0:04:22.17,Default,,0,0,0,,IJ' They've got the bad guys\Non the run {\i1}H'{\i0}
+Dialogue: 0,0:04:22.25,0:04:24.93,Default,,0,0,0,,IJ' They never stop\Ntill the job gets done {\i1}N{\i0}
+Dialogue: 0,0:04:25.01,0:04:29.33,Default,,0,0,0,,IJ' 'Cause when the world\Nis losing all control IJ'
+Dialogue: 0,0:04:29.41,0:04:31.57,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}\NIJ' Go N'
+Dialogue: 0,0:04:33.25,0:04:34.93,Default,,0,0,0,,IJ' One two three four go MN
+Dialogue: 0,0:04:35.01,0:04:36.37,Default,,0,0,0,,IJ' Teen Titans NH'
+Dialogue: 0,0:04:52.77,0:04:53.85,Default,,0,0,0,,[man]\NHey! StOp!
+Dialogue: 0,0:04:55.61,0:04:57.05,Default,,0,0,0,,Stop yourselves!
+Dialogue: 0,0:04:57.89,0:05:01.21,Default,,0,0,0,,I didn't journey back in time\N100 years to squabble.
+Dialogue: 0,0:05:01.29,0:05:02.81,Default,,0,0,0,,I came to steal
+Dialogue: 0,0:05:02.89,0:05:04.85,Default,,0,0,0,,the clock of eternity.
+Dialogue: 0,0:05:04.93,0:05:06.57,Default,,0,0,0,,Valuable in the past,
+Dialogue: 0,0:05:06.65,0:05:09.13,Default,,0,0,0,,priceless in the future.
+Dialogue: 0,0:05:09.21,0:05:10.45,Default,,0,0,0,,[Robin]\NBut for the present,
+Dialogue: 0,0:05:10.53,0:05:12.97,Default,,0,0,0,,you1lkeep\Nyour filthy hands off it.
+Dialogue: 0,0:05:13.05,0:05:15.57,Default,,0,0,0,,The Teen Titans.\NThis is a treat.
+Dialogue: 0,0:05:15.65,0:05:18.73,Default,,0,0,0,,I read all about you\Nin the historical archives,
+Dialogue: 0,0:05:18.81,0:05:20.81,Default,,0,0,0,,and now you're all history!
+Dialogue: 0,0:05:21.69,0:05:23.01,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:05:24.85,0:05:26.01,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:05:26.89,0:05:28.37,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:05:30.73,0:05:31.97,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:05:32.05,0:05:34.17,Default,,0,0,0,,[roars]
+Dialogue: 0,0:05:38.17,0:05:40.93,Default,,0,0,0,,Azarath Metrion Zinthos!
+Dialogue: 0,0:05:42.61,0:05:43.85,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:05:45.33,0:05:47.29,Default,,0,0,0,,Booyah!Huh?
+Dialogue: 0,0:05:50.81,0:05:52.01,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:05:52.09,0:05:53.73,Default,,0,0,0,,[creak]\N[electricity crackling]
+Dialogue: 0,0:05:53.81,0:05:56.49,Default,,0,0,0,,[groans]\NIt's draining my power cell!
+Dialogue: 0,0:05:56.57,0:05:58.53,Default,,0,0,0,,You cannot defeat Warp.
+Dialogue: 0,0:05:58.61,0:06:00.69,Default,,0,0,0,,Iam from the future.
+Dialogue: 0,0:06:05.61,0:06:06.89,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:06:06.97,0:06:11.09,Default,,0,0,0,,And you relics\Nare 100 years out of date.
+Dialogue: 0,0:06:18.25,0:06:21.09,Default,,0,0,0,,Ta-ta, Titans.\NI have enjoyed our time together,
+Dialogue: 0,0:06:21.17,0:06:24.21,Default,,0,0,0,,but I've got a very bright future\Nahead of me.
+Dialogue: 0,0:06:25.61,0:06:27.69,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:06:27.77,0:06:29.21,Default,,0,0,0,,What?\N[grunts]
+Dialogue: 0,0:06:29.77,0:06:30.73,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:06:31.09,0:06:32.45,Default,,0,0,0,,Starfi re!
+Dialogue: 0,0:06:34.33,0:06:37.13,Default,,0,0,0,,[clock ticking]
+Dialogue: 0,0:06:38.21,0:06:41.01,Default,,0,0,0,,[Starfire g ru nting]
+Dialogue: 0,0:06:42.97,0:06:44.65,Default,,0,0,0,,Let g0!
+Dialogue: 0,0:06:45.57,0:06:47.93,Default,,0,0,0,,You have endangered my friends
+Dialogue: 0,0:06:48.01,0:06:50.25,Default,,0,0,0,,and ruined Blorthog!
+Dialogue: 0,0:06:50.33,0:06:54.09,Default,,0,0,0,,Stop! If you damage the suit\Nbefore we reach my future...
+Dialogue: 0,0:06:54.17,0:06:55.45,Default,,0,0,0,,No!
+Dialogue: 0,0:06:55.53,0:06:58.37,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:07:00.25,0:07:02.81,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:07:03.69,0:07:04.85,Default,,0,0,0,,[thud]
+Dialogue: 0,0:07:06.37,0:07:07.41,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:07.49,0:07:09.45,Default,,0,0,0,,[shivering]
+Dialogue: 0,0:07:09.53,0:07:11.01,Default,,0,0,0,,What has happened?
+Dialogue: 0,0:07:11.09,0:07:12.69,Default,,0,0,0,,Uh, why is it cold?
+Dialogue: 0,0:07:12.77,0:07:14.61,Default,,0,0,0,,And where are my...
+Dialogue: 0,0:07:14.69,0:07:16.17,Default,,0,0,0,,[Starfire gasps]
+Dialogue: 0,0:07:16.89,0:07:18.45,Default,,0,0,0,,"Jfiends?
+Dialogue: 0,0:07:22.85,0:07:25.65,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:07:27.01,0:07:29.05,Default,,0,0,0,,Friends? Hello?
+Dialogue: 0,0:07:29.13,0:07:32.05,Default,,0,0,0,,Friends? Hello!
+Dialogue: 0,0:07:34.89,0:07:36.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:07:38.29,0:07:39.57,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:07:39.65,0:07:40.77,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:56.13,0:07:58.93,Default,,0,0,0,,[crumbling]
+Dialogue: 0,0:07:59.01,0:08:01.69,Default,,0,0,0,,[gasps]\NCyborg!
+Dialogue: 0,0:08:02.93,0:08:05.89,Default,,0,0,0,,Oh, Cyborg,\Nthank goodness you are...
+Dialogue: 0,0:08:05.97,0:08:08.21,Default,,0,0,0,,[gasps]\N[screams]
+Dialogue: 0,0:08:08.29,0:08:10.61,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:08:10.69,0:08:12.25,Default,,0,0,0,,Yo!
+Dialogue: 0,0:08:13.17,0:08:15.09,Default,,0,0,0,,Who's up here blasting my...
+Dialogue: 0,0:08:16.93,0:08:18.17,Default,,0,0,0,,Sta r?
+Dialogue: 0,0:08:20.33,0:08:22.97,Default,,0,0,0,,Starfire. I don't believe it.
+Dialogue: 0,0:08:23.05,0:08:26.25,Default,,0,0,0,,You--you haven't aged a day.
+Dialogue: 0,0:08:26.33,0:08:28.41,Default,,0,0,0,,Cyborg, what has happened?
+Dialogue: 0,0:08:28.49,0:08:30.65,Default,,0,0,0,,-Why are you--\N-Old?
+Dialogue: 0,0:08:33.45,0:08:34.81,Default,,0,0,0,,Well, that's what happens\Nto folks
+Dialogue: 0,0:08:34.89,0:08:36.37,Default,,0,0,0,,when you go away for 20 years.
+Dialogue: 0,0:08:36.45,0:08:37.53,Default,,0,0,0,,Twenty years?
+Dialogue: 0,0:08:37.61,0:08:39.73,Default,,0,0,0,,You disappeared, Star.
+Dialogue: 0,0:08:39.81,0:08:42.65,Default,,0,0,0,,That battle with Warp,\Nthat was a long time ago.
+Dialogue: 0,0:08:42.73,0:08:44.65,Default,,0,0,0,,You fell through a wormhole and...
+Dialogue: 0,0:08:45.37,0:08:47.37,Default,,0,0,0,,welcome to the future.
+Dialogue: 0,0:08:47.45,0:08:48.81,Default,,0,0,0,,The future?
+Dialogue: 0,0:08:48.89,0:08:50.57,Default,,0,0,0,,But...
+Dialogue: 0,0:08:51.01,0:08:52.73,Default,,0,0,0,,...l damaged his technology.
+Dialogue: 0,0:08:55.85,0:08:58.65,Default,,0,0,0,,Warp was planning to jump ahead\N100 years, right?
+Dialogue: 0,0:08:58.73,0:09:00.73,Default,,0,0,0,,Looks like\Nyou stopped him at 20.
+Dialogue: 0,0:09:00.81,0:09:03.09,Default,,0,0,0,,Still, I am confused.
+Dialogue: 0,0:09:03.17,0:09:05.93,Default,,0,0,0,,Please, why are you\Nin disrepair?
+Dialogue: 0,0:09:08.01,0:09:11.09,Default,,0,0,0,,Let's just say things haven't\Ngone so well since you left.
+Dialogue: 0,0:09:12.89,0:09:14.53,Default,,0,0,0,,But what of the other Titans?
+Dialogue: 0,0:09:14.61,0:09:16.01,Default,,0,0,0,,Where are our friends?
+Dialogue: 0,0:09:16.49,0:09:18.97,Default,,0,0,0,,The Titans are history, Star.
+Dialogue: 0,0:09:19.05,0:09:21.53,Default,,0,0,0,,Your friends\Naren't friends anymore.
+Dialogue: 0,0:09:22.41,0:09:24.97,Default,,0,0,0,,No. You are wrong.
+Dialogue: 0,0:09:25.05,0:09:27.21,Default,,0,0,0,,This... everything is wrong!
+Dialogue: 0,0:09:27.29,0:09:29.69,Default,,0,0,0,,How could such terrible things...
+Dialogue: 0,0:09:30.97,0:09:32.21,Default,,0,0,0,,Warp.
+Dialogue: 0,0:09:32.29,0:09:35.45,Default,,0,0,0,,His interference in the past\Nmust have changed our future!
+Dialogue: 0,0:09:35.53,0:09:36.85,Default,,0,0,0,,Star, I don't think--
+Dialogue: 0,0:09:36.93,0:09:39.13,Default,,0,0,0,,He caused all this badness\Nto happen.
+Dialogue: 0,0:09:39.21,0:09:40.57,Default,,0,0,0,,He made this technology
+Dialogue: 0,0:09:40.65,0:09:43.21,Default,,0,0,0,,and he is the one\Nwho can make things right!
+Dialogue: 0,0:09:44.25,0:09:46.09,Default,,0,0,0,,We must find Warp.
+Dialogue: 0,0:09:46.17,0:09:48.65,Default,,0,0,0,,-You will help me?\N-I wish I could.
+Dialogue: 0,0:09:48.73,0:09:50.73,Default,,0,0,0,,My last power cell burned out\Nyears ago.
+Dialogue: 0,0:09:50.81,0:09:53.25,Default,,0,0,0,,I've tried adapting this new stuff\Nto my old circuits,
+Dialogue: 0,0:09:53.33,0:09:57.37,Default,,0,0,0,,but I can't leave the tower, Star.\NI'm obsolete.
+Dialogue: 0,0:09:59.85,0:10:01.93,Default,,0,0,0,,Maybe one of the others\Ncan help.
+Dialogue: 0,0:10:02.01,0:10:03.65,Default,,0,0,0,,{\i1}[Cybwg] Ican tell you\Nhow to find B.B. and Raven.{\i0}
+Dialogue: 0,0:10:03.73,0:10:04.89,Default,,0,0,0,,{\i1}[Starfire]\NAnd Robin?{\i0}
+Dialogue: 0,0:10:04.97,0:10:06.57,Default,,0,0,0,,{\i1}[Cybwg]\NWe lost touch a long time ago.{\i0}
+Dialogue: 0,0:10:06.65,0:10:09.13,Default,,0,0,0,,{\i1}If you're looking for him,\Nyou're on your own.{\i0}
+Dialogue: 0,0:10:12.37,0:10:15.09,Default,,0,0,0,,[barking]
+Dialogue: 0,0:10:17.33,0:10:19.17,Default,,0,0,0,,[Beast Boy croaking]
+Dialogue: 0,0:10:19.25,0:10:21.05,Default,,0,0,0,,[whimperifl9]
+Dialogue: 0,0:10:22.37,0:10:24.13,Default,,0,0,0,,[snorting]
+Dialogue: 0,0:10:25.41,0:10:26.41,Default,,0,0,0,,You stink, pig!
+Dialogue: 0,0:10:26.49,0:10:28.29,Default,,0,0,0,,[both laughing]
+Dialogue: 0,0:10:28.37,0:10:29.89,Default,,0,0,0,,[snorting]
+Dialogue: 0,0:10:29.97,0:10:30.93,Default,,0,0,0,,[squealing]
+Dialogue: 0,0:10:31.01,0:10:32.77,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:10:32.85,0:10:34.01,Default,,0,0,0,,Oh, yeah, man.
+Dialogue: 0,0:10:34.09,0:10:35.09,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:10:36.53,0:10:37.89,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:10:40.45,0:10:42.45,Default,,0,0,0,,No way.
+Dialogue: 0,0:10:43.53,0:10:46.21,Default,,0,0,0,,It's you. But how?
+Dialogue: 0,0:10:46.29,0:10:47.81,Default,,0,0,0,,I require your help.
+Dialogue: 0,0:10:47.89,0:10:49.25,Default,,0,0,0,,What kind of help?
+Dialogue: 0,0:10:49.33,0:10:51.29,Default,,0,0,0,,The future is not\Nas it should be.
+Dialogue: 0,0:10:51.37,0:10:54.05,Default,,0,0,0,,We must find Warp.\NI will free you from this--
+Dialogue: 0,0:10:54.13,0:10:57.57,Default,,0,0,0,,This cage isn't to keep me in.\NIt's to keep those maniacs out.
+Dialogue: 0,0:11:00.25,0:11:02.69,Default,,0,0,0,,Look, after the Titans broke up
+Dialogue: 0,0:11:02.77,0:11:05.05,Default,,0,0,0,,I tried\Nthe whole solo-hero thing,
+Dialogue: 0,0:11:05.13,0:11:07.17,Default,,0,0,0,,got my butt kicked a lot.
+Dialogue: 0,0:11:07.25,0:11:08.77,Default,,0,0,0,,So now, well...
+Dialogue: 0,0:11:08.85,0:11:10.29,Default,,0,0,0,,[Squawks]
+Dialogue: 0,0:11:10.37,0:11:13.89,Default,,0,0,0,,Besides...\NI'm in the showbiz now.
+Dialogue: 0,0:11:19.53,0:11:22.33,Default,,0,0,0,,[crackling]
+Dialogue: 0,0:11:25.33,0:11:26.49,Default,,0,0,0,,Raven?
+Dialogue: 0,0:11:26.57,0:11:29.73,Default,,0,0,0,,Raven, it is Starfire,\Nyour friend.
+Dialogue: 0,0:11:29.81,0:11:33.17,Default,,0,0,0,,No such thing.
+Dialogue: 0,0:11:33.25,0:11:34.33,Default,,0,0,0,,Please, Raven, I--
+Dialogue: 0,0:11:34.41,0:11:36.17,Default,,0,0,0,,Just another figment.
+Dialogue: 0,0:11:36.25,0:11:37.89,Default,,0,0,0,,Don't even look.
+Dialogue: 0,0:11:37.97,0:11:40.09,Default,,0,0,0,,You must listen!\Nlam here because--
+Dialogue: 0,0:11:40.17,0:11:42.29,Default,,0,0,0,,I'm never coming back.\NGo away!
+Dialogue: 0,0:11:44.73,0:11:46.45,Default,,0,0,0,,It has to go away,
+Dialogue: 0,0:11:46.53,0:11:48.49,Default,,0,0,0,,just like before,
+Dialogue: 0,0:11:48.57,0:11:51.65,Default,,0,0,0,,just like all the others.
+Dialogue: 0,0:11:51.73,0:11:52.77,Default,,0,0,0,,[Starfire]\NYour mind...
+Dialogue: 0,0:11:53.09,0:11:54.93,Default,,0,0,0,,Without friends\Nyou must have...
+Dialogue: 0,0:11:55.01,0:11:56.21,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:11:59.49,0:12:00.61,Default,,0,0,0,,[door shuts]
+Dialogue: 0,0:12:06.65,0:12:08.13,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:12:08.61,0:12:10.13,Default,,0,0,0,,What's the matter, dear?
+Dialogue: 0,0:12:10.21,0:12:11.81,Default,,0,0,0,,Have I come at a bad time?
+Dialogue: 0,0:12:12.61,0:12:14.21,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:23.93,0:12:25.13,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:12:26.41,0:12:27.89,Default,,0,0,0,,[crash]
+Dialogue: 0,0:12:27.97,0:12:30.57,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:12:33.37,0:12:35.53,Default,,0,0,0,,You have also become old.
+Dialogue: 0,0:12:36.89,0:12:38.65,Default,,0,0,0,,That's what happens\Nwhen someone steals
+Dialogue: 0,0:12:38.73,0:12:40.73,Default,,0,0,0,,my Vortex Regulator.
+Dialogue: 0,0:12:40.81,0:12:42.73,Default,,0,0,0,,The regulator, if you please.
+Dialogue: 0,0:12:42.81,0:12:45.37,Default,,0,0,0,,I really must get back\Nto my future.
+Dialogue: 0,0:12:45.45,0:12:47.81,Default,,0,0,0,,If you ever wish\Nto see your future,
+Dialogue: 0,0:12:47.89,0:12:51.25,Default,,0,0,0,,you will repair the damage\Nyou have done to my past!
+Dialogue: 0,0:12:51.77,0:12:52.93,Default,,0,0,0,,Damage?
+Dialogue: 0,0:12:53.01,0:12:54.57,Default,,0,0,0,,The silly girl.
+Dialogue: 0,0:12:54.65,0:12:56.53,Default,,0,0,0,,There's nothing wrong\Nwith your past.
+Dialogue: 0,0:12:56.61,0:12:59.25,Default,,0,0,0,,One cannot damage history
+Dialogue: 0,0:12:59.33,0:13:01.49,Default,,0,0,0,,because history\Ncannot be changed.
+Dialogue: 0,0:13:01.57,0:13:03.61,Default,,0,0,0,,I went back in time\Nto steal this
+Dialogue: 0,0:13:03.69,0:13:05.73,Default,,0,0,0,,because history\Nsays it disappeared,
+Dialogue: 0,0:13:05.81,0:13:07.93,Default,,0,0,0,,and history says it disappeared
+Dialogue: 0,0:13:08.01,0:13:10.25,Default,,0,0,0,,because I went back\Nto steal it.
+Dialogue: 0,0:13:10.33,0:13:12.85,Default,,0,0,0,,Past, present, future,
+Dialogue: 0,0:13:12.93,0:13:15.65,Default,,0,0,0,,it's all written in stone,\Nmy dear.
+Dialogue: 0,0:13:18.81,0:13:21.57,Default,,0,0,0,,And nothing you do\Ncan ever change it.
+Dialogue: 0,0:13:21.65,0:13:22.81,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:13:25.21,0:13:26.77,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:28.45,0:13:29.61,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:13:29.69,0:13:30.81,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:13:32.73,0:13:33.93,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:13:35.49,0:13:37.61,Default,,0,0,0,,Another time, perhaps.
+Dialogue: 0,0:13:37.69,0:13:38.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:13:41.93,0:13:43.13,Default,,0,0,0,,[Robin]\NIt's good to see you again.
+Dialogue: 0,0:13:43.53,0:13:44.73,Default,,0,0,0,,Robin?
+Dialogue: 0,0:13:45.29,0:13:47.85,Default,,0,0,0,,I haven't used that name\Nin a long time.
+Dialogue: 0,0:13:48.69,0:13:50.97,Default,,0,0,0,,Call me Nightwing.
+Dialogue: 0,0:14:00.41,0:14:03.21,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:14:13.61,0:14:14.73,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:14:16.53,0:14:18.41,Default,,0,0,0,,I heard\Nyou've been looking for help.
+Dialogue: 0,0:14:18.49,0:14:20.25,Default,,0,0,0,,There is nothing you can do.
+Dialogue: 0,0:14:20.33,0:14:22.13,Default,,0,0,0,,There is nothing anyone can do.
+Dialogue: 0,0:14:22.21,0:14:23.85,Default,,0,0,0,,The past cannot be repaired.
+Dialogue: 0,0:14:23.93,0:14:26.09,Default,,0,0,0,,The future cannot be altered,
+Dialogue: 0,0:14:26.17,0:14:28.13,Default,,0,0,0,,no matter how wrong it seems.
+Dialogue: 0,0:14:28.21,0:14:30.57,Default,,0,0,0,,So it's impossible.
+Dialogue: 0,0:14:31.85,0:14:35.57,Default,,0,0,0,,Good. lf memory serves,\Nwe've done the impossible before.
+Dialogue: 0,0:14:38.09,0:14:41.65,Default,,0,0,0,,I held onto this, just in case.
+Dialogue: 0,0:14:45.37,0:14:46.81,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:14:55.25,0:14:58.13,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:15:02.89,0:15:05.69,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:15:12.17,0:15:14.97,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:15:20.21,0:15:21.41,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:27.93,0:15:30.41,Default,,0,0,0,,Tick tock, tick tock.
+Dialogue: 0,0:15:31.17,0:15:33.17,Default,,0,0,0,,Just a few more seconds\Nand I shall finally..
+Dialogue: 0,0:15:33.25,0:15:34.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:35.49,0:15:37.17,Default,,0,0,0,,The future will have to wait.
+Dialogue: 0,0:15:37.25,0:15:38.97,Default,,0,0,0,,You just ran out of time.
+Dialogue: 0,0:15:39.49,0:15:40.69,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:15:42.53,0:15:43.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:45.45,0:15:46.45,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:15:46.93,0:15:47.89,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:15:53.93,0:15:55.29,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:16:01.29,0:16:02.25,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:16:05.69,0:16:06.65,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:16:09.65,0:16:11.45,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:16:14.29,0:16:15.29,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:16:19.29,0:16:21.37,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:31.45,0:16:33.17,Default,,0,0,0,,[thud]\N[grOans]
+Dialogue: 0,0:16:38.85,0:16:40.85,Default,,0,0,0,,'[9l'unts]\N'Star! [9 ru nts]
+Dialogue: 0,0:16:45.89,0:16:47.25,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:16:50.65,0:16:52.81,Default,,0,0,0,,-Booyah.\N-Cyborg!
+Dialogue: 0,0:16:53.61,0:16:55.57,Default,,0,0,0,,You are repaired!
+Dialogue: 0,0:16:56.17,0:16:58.37,Default,,0,0,0,,-G|ad you could make it.\N-Wou|dn't have missed it.
+Dialogue: 0,0:16:58.45,0:17:00.33,Default,,0,0,0,,Now, who said y'all\Ncould start without me?
+Dialogue: 0,0:17:00.93,0:17:04.33,Default,,0,0,0,,So sorry. Perhaps I should\Nfinish you first!
+Dialogue: 0,0:17:04.41,0:17:05.69,Default,,0,0,0,,[roars]
+Dialogue: 0,0:17:05.77,0:17:07.21,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:17:08.61,0:17:09.85,Default,,0,0,0,,[roars]
+Dialogue: 0,0:17:11.69,0:17:13.53,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:17:19.29,0:17:21.77,Default,,0,0,0,,Nobody hurts my friends.
+Dialogue: 0,0:17:26.25,0:17:28.33,Default,,0,0,0,,Dude, that is so unfair.
+Dialogue: 0,0:17:32.09,0:17:34.73,Default,,0,0,0,,It seems my time has come.
+Dialogue: 0,0:17:34.81,0:17:36.41,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:17:40.97,0:17:42.49,Default,,0,0,0,,{electricity crackling]\N-[groans]
+Dialogue: 0,0:17:42.57,0:17:44.13,Default,,0,0,0,,No!
+Dialogue: 0,0:17:44.21,0:17:46.61,Default,,0,0,0,,[voice increasing in pitch]\NNo!
+Dialogue: 0,0:17:46.69,0:17:49.41,Default,,0,0,0,,No!
+Dialogue: 0,0:17:55.53,0:17:57.97,Default,,0,0,0,,[bawling]
+Dialogue: 0,0:17:58.05,0:18:00.97,Default,,0,0,0,,Okay, I am not\Nchanging any diapers.
+Dialogue: 0,0:18:03.29,0:18:04.81,Default,,0,0,0,,We gotta get you home. Come on.
+Dialogue: 0,0:18:13.53,0:18:14.97,Default,,0,0,0,,I'm redirecting the wormhole.
+Dialogue: 0,0:18:15.57,0:18:17.25,Default,,0,0,0,,Starfire, go!
+Dialogue: 0,0:18:21.49,0:18:23.53,Default,,0,0,0,,Please, must this really be\Nour future?
+Dialogue: 0,0:18:25.49,0:18:27.93,Default,,0,0,0,,Is there nothing I can do\Nto change it?
+Dialogue: 0,0:18:30.53,0:18:32.97,Default,,0,0,0,,I'm sorry, Star.\NThere isn't time.
+Dialogue: 0,0:18:46.41,0:18:49.21,Default,,0,0,0,,[clock ticking]
+Dialogue: 0,0:18:51.37,0:18:54.05,Default,,0,0,0,,Ta-ta, Titans,\NI have enjoyed our time together,
+Dialogue: 0,0:18:54.13,0:18:56.85,Default,,0,0,0,,but I've got a very bright future\Nahead of me.
+Dialogue: 0,0:18:57.93,0:18:59.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:59.93,0:19:01.01,Default,,0,0,0,,What? [grunts]
+Dialogue: 0,0:19:01.93,0:19:03.25,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:19:03.61,0:19:04.85,Default,,0,0,0,,Starfi re!
+Dialogue: 0,0:19:05.41,0:19:06.77,Default,,0,0,0,,Um, where did she..
+Dialogue: 0,0:19:09.61,0:19:10.73,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:19:12.05,0:19:13.05,Default,,0,0,0,,-Dude!\N-Whoa!
+Dialogue: 0,0:19:13.13,0:19:15.69,Default,,0,0,0,,Star, what happened?
+Dialogue: 0,0:19:15.77,0:19:17.93,Default,,0,0,0,,History said it disappeared,
+Dialogue: 0,0:19:18.01,0:19:20.65,Default,,0,0,0,,but history was wrong!
+Dialogue: 0,0:19:25.89,0:19:27.61,Default,,0,0,0,,{\i1}[Starfire] Then Nightwing\Nhanded me the clock{\i0}
+Dialogue: 0,0:19:27.69,0:19:30.17,Default,,0,0,0,,and I entered the vortex.
+Dialogue: 0,0:19:31.65,0:19:32.93,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:19:33.41,0:19:36.37,Default,,0,0,0,,Bald? You're telling me\NI'm going to be bald?
+Dialogue: 0,0:19:36.45,0:19:37.53,Default,,0,0,0,,[sobS]
+Dialogue: 0,0:19:37.97,0:19:40.49,Default,,0,0,0,,Guess you were right\Nabout all that Rekmas stuff.
+Dialogue: 0,0:19:40.57,0:19:42.81,Default,,0,0,0,,I don't want us to drift apart.
+Dialogue: 0,0:19:42.89,0:19:45.85,Default,,0,0,0,,Does it all have to happen?\NIsn't there anything we can--
+Dialogue: 0,0:19:45.93,0:19:49.13,Default,,0,0,0,,Our friendship has already\Nchanged Warp's past.
+Dialogue: 0,0:19:49.21,0:19:52.09,Default,,0,0,0,,I believe it can\Nalso change our future.
+Dialogue: 0,0:19:52.17,0:19:54.57,Default,,0,0,0,,So is it too late to do this
+Dialogue: 0,0:19:54.65,0:19:57.25,Default,,0,0,0,,festival of friendship thing?
+Dialogue: 0,0:19:57.77,0:19:59.73,Default,,0,0,0,,Oh, it's never too late!
+Dialogue: 0,0:20:01.49,0:20:03.29,Default,,0,0,0,,Happy Blorthog!
+Dialogue: 0,0:20:03.37,0:20:04.85,Default,,0,0,0,,I thought it was Blort-hog.
+Dialogue: 0,0:20:05.17,0:20:07.73,Default,,0,0,0,,Okay, I feel like a windchime.
+Dialogue: 0,0:20:10.49,0:20:13.33,Default,,0,0,0,,So, Nightwing, huh?
+Dialogue: 0,0:20:19.61,0:20:22.41,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:20:30.85,0:20:33.49,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:33.57,0:20:36.49,Default,,0,0,0,,IJ' Teen Titans let's go N'
+Dialogue: 0,0:20:36.57,0:20:39.13,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:39.21,0:20:41.97,Default,,0,0,0,,IJ' Teen Titans let's go N'
+Dialogue: 0,0:20:42.05,0:20:44.73,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:44.81,0:20:47.49,Default,,0,0,0,,{\i1}N{\i0} Teen Titans let's go NH'
